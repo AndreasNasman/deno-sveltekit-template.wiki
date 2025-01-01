@@ -26,7 +26,8 @@
        the second time when loading the page in a browser. I am unsure which
        package is the culprit.
    - Add `"nodeModulesDir": "auto"` to `deno.jsonc` as instructed when running
-     the command above and then run `deno install --allow-scripts` to generate a `node_modules` directory.
+     the command above and then run `deno install --allow-scripts` to generate a
+     `node_modules` directory.
    - Add `"$schema": "https://deno.land/x/deno/cli/schemas/config-file.v1.json"`
      to `deno.jsonc`.
      - Source:
