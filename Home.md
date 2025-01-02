@@ -1,4 +1,4 @@
-# Steps used to create this template project
+# Steps to create this template project
 
 1. Initialize a SvelteKit project with the command and options below.
 
