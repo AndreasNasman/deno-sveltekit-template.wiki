@@ -72,6 +72,11 @@
    - Add a [\<svelte:head\>](https://svelte.dev/docs/svelte/svelte-head) tag.
    - Add a basic `robots.txt` file containing `User-agent: *` and `Allow: /`.
 
+# Gotchas
+
+- `compilerOptions` is not the same in `tsconfig.json` and `deno.jsonc`.
+- `deno fmt` has "recommended" on by default.
+
 # Resources
 
 - <https://deno.com/blog/web-frameworks-on-deno#sveltekit>
