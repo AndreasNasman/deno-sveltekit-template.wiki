@@ -26,8 +26,8 @@
        the second time when loading the page in a browser. I am unsure which
        package is the culprit.
    - Add `"nodeModulesDir": "auto"` to `deno.jsonc` as instructed when running
-     the command above and then run `deno install --allow-scripts` to generate a
-     `node_modules` directory.
+     the command above and then run `deno install --allow-scripts` to generate
+     `node_modules`.
    - Add `"$schema": "https://deno.land/x/deno/cli/schemas/config-file.v1.json"`
      to `deno.jsonc`.
      - Source:
@@ -35,8 +35,8 @@
      - **Match the order of the properties in `deno.jsonc` with the schema**.
    - Migrate `version` directly.
    - Migrate `scripts` as `tasks`.
-   - Remove `devDependencies` from `package.json` since these should now be
-     listed as `imports` in `deno.jsonc`.
+   - Remove `devDependencies` from `package.json` since `deno.jsonc` lists them
+     as `imports`.
    - Remove `name` from `package.json`. Adding a name property to `deno.jsonc`
      causes `deno install --allow-scripts` to warn that `exports` also should be
      defined.
@@ -55,7 +55,7 @@
 1. Add `"checkJs": true` to `deno.jsonc` to type check `svelte.config.js`.
    - This file cannot be a `.ts` file at the time of writing. See
      <https://github.com/sveltejs/kit/issues/5867> for more information.
-1. Add Deno check, format and lint tasks to `deno.jsonc`.
+1. Add Deno check, format, and lint tasks to `deno.jsonc`.
    - `"check": "deno check . && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"`
    - `"format": "deno fmt --unstable-component"`
    - `"lint": "deno lint"`
