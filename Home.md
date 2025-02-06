@@ -22,9 +22,9 @@
      ```
 
    - Adjust package versions to match those defined in `package.json`.
-     - Installing the latest versions of packages causes `deno run dev` to fail
-       the second time when loading the page in a browser. I am unsure which
-       package is the culprit.
+     - **NB: Upgrading to the latest versions of packages causes `deno run dev`
+       to fail the second time when loading the page in a browser. I am unsure
+       which package is the culprit.**
    - Add `"nodeModulesDir": "auto"` to `deno.jsonc` as instructed when running
      the command above and then run `deno install --allow-scripts` to generate
      `node_modules`.
@@ -32,7 +32,7 @@
      to `deno.jsonc`.
      - Source:
        <https://docs.deno.com/runtime/fundamentals/configuration/#json-schema>.
-     - **Match the order of the properties in `deno.jsonc` with the schema**.
+     - Follow the order of the properties in `deno.jsonc` with the schema.
    - Migrate `version` directly.
    - Migrate `scripts` as `tasks`.
    - Remove `devDependencies` from `package.json` since `deno.jsonc` lists them
@@ -67,7 +67,7 @@
 1. Refactor `README.md` to Deno.
    - All references to "npm" and "npx" have Deno counterparts.
 1. Format files with `deno run format`.
-1. Sort properties manually.
+1. Sort properties alphabetically.
 1. Adjust files to achieve a perfect Lighthouse score.
    - Add a [\<svelte:head\>](https://svelte.dev/docs/svelte/svelte-head) tag.
    - Add a basic `robots.txt` file containing `User-agent: *` and `Allow: /`.
