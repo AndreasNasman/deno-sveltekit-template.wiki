@@ -1,4 +1,4 @@
-# Steps to create this template project
+# Steps used to create this template project
 
 1. Initialize a SvelteKit project with the command and options below.
 
@@ -74,7 +74,7 @@
 
 # Gotchas
 
-- `compilerOptions` is not the same in `tsconfig.json` and `deno.jsonc`.
+- `compilerOptions` differs in `tsconfig.json` and `deno.jsonc`.
 - `deno fmt` has "recommended" on by default.
 
 # Resources
